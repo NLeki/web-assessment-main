@@ -58,5 +58,5 @@ CREATE TABLE IF NOT EXISTS `book_review_db`.`reviews` (
 
 
 
-CREATE USER 'review_books_app'@'localhost' IDENTIFIED BY '2022'; 
+CREATE USER 'review_books_app'@'localhost' IDENTIFIED BY 'your_password'; 
 GRANT ALL PRIVILEGES ON book_review_db.* TO 'review_books_app'@'localhost';

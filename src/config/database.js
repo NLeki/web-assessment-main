@@ -8,7 +8,7 @@ async function initializeDatabase() {
     const poolWithoutDb = mysql.createPool({
       host: 'localhost',
       user: 'review_books_app',
-      password: '2022',
+      password: process.env.DB_PASSWORD,
     }).promise();
 
     // Create the database if it does not exist
@@ -19,7 +19,7 @@ async function initializeDatabase() {
     pool = mysql.createPool({
       host: 'localhost',
       user: 'review_books_app',
-      password: '2022',
+      password: process.env.DB_PASSWORD,
       database: 'book_review_db',
     }).promise();
 
